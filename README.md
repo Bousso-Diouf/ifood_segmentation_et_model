@@ -4,7 +4,7 @@
 iFood a testé une campagne marketing pilote auprès de 2 240 clients, et elle a perdu de l'argent (profit de −3 046). Ce projet cherche à comprendre qui accepte l'offre, à segmenter la clientèle et à construire un modèle qui cible les bons clients pour la prochaine campagne.
 
 ## Aperçu
-![Dashboard](dashboard_exploration)
+![Dashboard](dashboard_exploration.png)
 
 ## Outils utilisés
 - **Power Query** : nettoyage et préparation des données
